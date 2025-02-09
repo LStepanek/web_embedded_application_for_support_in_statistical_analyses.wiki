@@ -38,9 +38,9 @@ loaded via a namespace (and not attached):
 [17] htmltools_0.5.8.1
 ```
 
-2. Installed and Loaded Packages
+## 2. Installed and Loaded Packages (Dependencies)
 
-The following R code retrieves information about all loaded namespaces, listing their version details.
+The following R code retrieves information about all loaded namespaces (dependencies), listing their version details.
 
 ```r
 do.call(
