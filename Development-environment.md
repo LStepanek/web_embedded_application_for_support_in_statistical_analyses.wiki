@@ -1,5 +1,3 @@
-# Development Environment
-
 This document provides an overview of the development environment, including session details, package versions, and deployment options.
 
 ---
@@ -43,7 +41,7 @@ loaded via a namespace (and not attached):
 The following R code retrieves information about all loaded namespaces (dependencies), listing their version details.
 
 ```r
-do.call(
+> do.call(
     what = "cat",
     args = lapply(
         loadedNamespaces(),
