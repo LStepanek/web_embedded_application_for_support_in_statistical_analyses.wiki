@@ -33,6 +33,6 @@ This page provides a **risk analysis** of the Shiny application, identifying pot
 ---
 
 ## **Summary**
-- **High Risks:** Performance bottlenecks, security vulnerabilities (e.g., unauthorized access, code injection).
+- **High Risks:** Performance bottlenecks, security vulnerabilities (e.g., code injection).
 - **Moderate Risks:** User errors, UI freezing, file upload limits.
 - **Low Risks:** Browser compatibility, hosting downtime (if managed properly).
