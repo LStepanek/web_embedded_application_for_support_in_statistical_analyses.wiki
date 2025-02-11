@@ -1,5 +1,3 @@
-# **Shiny Application Overview**
-
 ## **1. Language**
 Due to the focus of the application on statistics, where **R** is the most used language, we chose it also because of the possible addition of community libraries.
 
