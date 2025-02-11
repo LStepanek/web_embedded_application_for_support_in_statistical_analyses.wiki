@@ -1,9 +1,9 @@
 Welcome to the `web_embedded_application_for_support_in_statistical_analyses` wiki!
 
-[Feature Requests for the Application](https://github.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/wiki/Feature-Requests-for-the-Application)
+[A. Feature Requests for the Application](https://github.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/wiki/Feature-Requests-for-the-Application)
 
-[Shiny Application Overview](https://github.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/wiki/Shiny-Application-Overview)
+[B. Shiny Application Overview](https://github.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/wiki/Shiny-Application-Overview)
 
-[Application Folder Architecture](https://github.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/wiki/Application-Folder-Architecture)
+[C. Application Folder Architecture](https://github.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/wiki/Application-Folder-Architecture)
 
-[Development Environment](https://github.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/wiki/Development-Environment)
+[D. Development Environment](https://github.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/wiki/Development-Environment)
