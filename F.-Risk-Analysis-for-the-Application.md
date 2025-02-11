@@ -1,5 +1,3 @@
-# **Risk Analysis for Shiny Application**
-
 This page provides a **risk analysis** of the Shiny application, identifying potential **technical, security, and operational risks**, along with their **mitigation strategies**.
 
 ---
