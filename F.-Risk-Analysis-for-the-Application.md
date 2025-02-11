@@ -44,7 +44,6 @@ This page provides a **risk analysis** of the Shiny application, identifying pot
 ## **5. Sources and References**
 - **NIST 800-30:** Guide for Conducting Risk Assessments [(NIST)](https://csrc.nist.gov/publications/detail/sp/800-30/rev-1/final) -- used for the priority and mitigation effectiveness estimation
 - **OWASP Risk Rating Methodology:** [(OWASP)](https://owasp.org/www-community/OWASP_Risk_Rating_Methodology)
-- **ISO 31000:** International Standard for Risk Management [(ISO)](https://www.iso.org/iso-31000-risk-management.html)
 - **Cloudflare DoS Protection Reports:** [(Cloudflare Security)](https://www.cloudflare.com/ddos/)
 
 These sources provide the basis for risk assessment and mitigation strategies. The effectiveness of mitigation measures is subject to real-world conditions and implementation quality.
