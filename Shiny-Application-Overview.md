@@ -1,9 +1,9 @@
 # **Shiny Application Overview**
 
-## **Language**
+## **1. Language**
 Due to the focus of the application on statistics, where **R** is the most used language, we chose it also because of the possible addition of community libraries.
 
-## **Framework Comparison**
+## **2. Framework Comparison**
 
 | Feature            | Shiny (R)                | Dash (Python)          | Streamlit (Python)      | Flask (Python)         | FastAPI (Python)       | Django (Python)        |
 |--------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
@@ -20,41 +20,41 @@ We prefer **R** as a language, so we chose **Shiny**.
 
 ---
 
-## **Summary of the Shiny Framework**
+## **3. Summary of the Shiny Framework**
 
-### **Core Functionality**
+### **3.1 Core Functionality**
 - **Interactive Web Applications** – Build interactive dashboards and data-driven web apps directly in **R**.
 - **Reactive Programming** – Automatically updates outputs when inputs change.
 - **No HTML/JS Required** – All UI and logic are written in pure **R**.
 
-### **UI & Visualization**
+### **3.2 UI & Visualization**
 - **Pre-built UI Components** – Sliders, dropdowns, tables, plots, etc.
 - **Custom HTML & CSS Support** – Extend Shiny with **Bootstrap, CSS, JavaScript** for advanced customization.
 - **Seamless Integration with R Libraries** – Supports **ggplot2, dplyr, leaflet, plotly**, etc.
 
-### **Backend & Performance**
+### **3.3 Backend & Performance**
 - **Single-threaded by Default** – Handles one request at a time (can be scaled with **Shiny Server Pro** or **Docker**).
 - **Session-based User Handling** – Each user session runs independently.
 - **Can Use External Databases** – Connects to **MySQL, PostgreSQL, SQLite**, etc.
 
-### **Deployment & Hosting**
+### **3.4 Deployment & Hosting**
 - **Local Deployment** – Run apps in **RStudio** or command line (`shinyApp()`).
 - **Cloud Hosting** – Supports **ShinyApps.io, Posit Connect, AWS, Google Cloud, Docker**.
 - **On-Premise Deployment** – Can run on **Shiny Server (Open Source & Pro)**.
 
-### **Extensions & Scalability**
+### **3.5 Extensions & Scalability**
 - **Modular Development** – Build large apps with **Shiny modules**.
 - **APIs & Integration** – Can integrate with **Plumber (REST APIs), JavaScript, Flask**.
 - **Scalability Options** – Load balancing and **Docker-based scaling** for high-performance apps.
 
-### **Security & Access Control**
+### **3.6 Security & Access Control**
 - **User Authentication** – Built-in authentication in **Shiny Server Pro & Posit Connect**.
 - **Data Protection** – Supports **HTTPS, secure databases, and user role management**.
 - **Restricted Access** – Control access to apps via **login or API keys**.
 
 ---
 
-## **Platform Comparison**
+## **4. Platform Comparison**
 
 | Platform           | Application Type         | Deployment Complexity  | Scalability             | Security               | Cost                   | Best For               |
 |--------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
@@ -69,9 +69,9 @@ For the needs of the project, **ShinyApps.io** is sufficient. Additionally, most
 
 ---
 
-## **Deployment**
+## **5. Deployment**
 
-### **1. Via script using `{rsconnect}` package for ShinyApps.io**
+### **5.1 Via script using `{rsconnect}` package for ShinyApps.io**
 ```r
 install.packages("rsconnect")
 
@@ -83,7 +83,7 @@ library(rsconnect)
 deployApp(appDir = "/path/to/your/app")
 ```
 
-### **2. Via SSH (For self-hosted Shiny Server)**
+### **5.2 Via SSH (For self-hosted Shiny Server)**
 ```sh
 ssh user@your-server-ip
 scp -r /path/to/your/app user@your-server-ip:/srv/shiny-server/myapp
@@ -92,7 +92,7 @@ sudo systemctl restart shiny-server
 
 ---
 
-## **Final Notes**
+## **6. Final Notes**
 - **ShinyApps.io** is sufficient for deployment.
 - **Shiny is the preferred framework** for its **ease of use, interactivity, and ecosystem**.
 - Future **scalability options** include **Docker, AWS, or Kubernetes**.
