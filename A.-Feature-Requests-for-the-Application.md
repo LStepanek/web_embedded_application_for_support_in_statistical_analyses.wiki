@@ -32,25 +32,6 @@ These are features that **end-users (data analysts, researchers, students, etc.)
 
 ---
 
-### **2. Developer-Oriented Feature Requests**
-These are features that would **improve maintainability, scalability, and performance** of the app.
-
-#### **2.1 Backend & Performance**
-- **Problem:** The application must handle large datasets efficiently without performance bottlenecks.
-- **Solution:** Optimize **data handling using `data.table`**, implement **reactive programming**, and **cache results**.
-
-#### **2.2 Code Maintainability & Testing**
-- **Problem:** Errors in application logic may go undetected without automated testing.
-- **Solution:** Implement **unit tests and integration tests** using `{testthat}` and `{shinytest2}`.
-
-#### **2.3 Deployment & Hosting**
-- **Problem:** The app needs to be easily deployable across multiple environments.
-- **Solution:** Support **ShinyApps.io, AWS, or private Shiny Server hosting** with **SSH-based deployment options**.
-
-#### **2.4 Security & Access Control**
-- **Problem:** The app may be vulnerable to **unauthorized access** and **data breaches**.
-- **Solution:** Implement **HTTPS, authentication, and rate limiting** to ensure secure data handling.
-
 ## **3. User-Oriented Feature Requests**
 These are features that **end-users (data analysts, researchers, students, etc.)** might expect.
 
