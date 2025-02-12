@@ -5,7 +5,7 @@
 
 **Solution:** This Shiny application bridges the gap by providing a **fully interactive, intuitive, and reactive** web-based interface for statistical decision-making. It allows users to upload and explore datasets, generate visualizations, run statistical tests, and even apply machine learning techniques -- all without needing deep coding expertise.
 
-## **1. Feature Requests & User Stories (Vision)**
+## **1. Feature Requests & Use Cases (Vision)**
 
 ### **1.1 User-Oriented Feature Requests**
 These are features that **end-users (data analysts, researchers, students, etc.)** might expect.
