@@ -8,7 +8,7 @@
 ### **Alternative Solutions**
 While Shiny provides an adaptable and extensible approach, alternative solutions exist for performing similar statistical tasks. Some well-known alternatives include **online statistical calculators** and **fixed common tools**, such as:
 
-#### **(i) Online Statistical Calculators (e.g., (DATAtab)[https://datatab.net/])**
+#### **(i) Online Statistical Calculators (e.g., (DATAtab)[https://datatab.net/])** ----
 **Advantages:**
 - No installation or maintenance required.
 - User-friendly interface with essential statistical functions.
@@ -20,7 +20,7 @@ While Shiny provides an adaptable and extensible approach, alternative solutions
 - **Restricted dataset handling** – Often supports only small datasets and limited file formats.
 - **No advanced customization** – Users cannot integrate domain-specific analyses or external APIs.
 
-#### **(ii) Spreadsheet-Based Tools (Excel, Google Sheets with Add-ons)**
+#### **(ii) Spreadsheet-Based Tools (Excel, Google Sheets with Add-ons)** ----
 **Advantages:**
 - Familiar interface for most users.
 - Built-in statistical functions.
@@ -32,7 +32,7 @@ While Shiny provides an adaptable and extensible approach, alternative solutions
 - **Inefficient for large datasets**.
 - **Not optimized for dashboards and visual reporting**.
 
-#### **(iii) Dedicated Statistical Software (SPSS, SAS, Stata, Jamovi, JASP)**
+#### **(iii) Dedicated Statistical Software (SPSS, SAS, Stata, Jamovi, JASP)** ----
 **Advantages:**
 - Comprehensive built-in statistical models and tests.
 - Widely used in academia and industry.
@@ -43,9 +43,8 @@ While Shiny provides an adaptable and extensible approach, alternative solutions
 - **Steep learning curve** for new users.
 - **Limited flexibility for building interactive applications.**
 
----
 
-### **Comparison of This Shiny Application and Alternative Solutions**
+### **Comparison of This Shiny Application and Alternative Solutions** ----
 
 | Feature | Online Calculators | Excel/Google Sheets | Statistical Software | **Shiny Application** |
 |---------|-------------------|--------------------|--------------------|-------------------|
@@ -62,6 +61,8 @@ While Shiny provides an adaptable and extensible approach, alternative solutions
 - **Compared to spreadsheets** – This application offers interactivity, reactivity, and possibly richer statistical modeling.
 - **Compared to statistical software** – This application is free, open-source, and user-friendly while still providing advanced analytical capabilities.
 
+
+---
 
 ## **1. Feature Requests & Use Cases (Vision)**
 
