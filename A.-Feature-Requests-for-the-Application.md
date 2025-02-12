@@ -8,7 +8,7 @@
 ### **Alternative Solutions**
 While Shiny provides an adaptable and extensible approach, alternative solutions exist for performing similar statistical tasks. Some well-known alternatives include **online statistical calculators** and **fixed common tools**, such as:
 
-#### **(i) Online Statistical Calculators (e.g., (DATAtab)[https://datatab.net/])** ----
+#### **(i) Online Statistical Calculators (e.g., [DATAtab](https://datatab.net/))** ----
 **Advantages:**
 - No installation or maintenance required.
 - User-friendly interface with essential statistical functions.
@@ -31,6 +31,7 @@ While Shiny provides an adaptable and extensible approach, alternative solutions
 - **Limited statistical capabilities** – Advanced statistical modeling is difficult or not available.
 - **Inefficient for large datasets**.
 - **Not optimized for dashboards and visual reporting**.
+- **Commercial products, not free of charge.**.
 
 #### **(iii) Dedicated Statistical Software (SPSS®, SAS®, Stata®, Jamovi, JASP)** ----
 **Advantages:**
