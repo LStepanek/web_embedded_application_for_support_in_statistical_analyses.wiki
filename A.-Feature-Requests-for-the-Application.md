@@ -3,7 +3,7 @@
 ## **The Problem Statement: Why This Application?**
 **Problem:** Data analysts, researchers, and students often struggle with handling, exploring, and analyzing datasets efficiently without complex programming knowledge. Many existing tools require advanced R scripting, lack interactivity, or fail to support dynamic data exploration. Users need a solution that allows them to **upload, explore, visualize, and analyze data interactively** in a user-friendly web-based environment.
 
-**Solution:** This Shiny application bridges the gap by providing a **fully interactive, intuitive, and reactive** web-based interface for statistical decision-making. It allows users to upload and explore datasets, generate visualizations, run statistical tests, and even apply machine learning techniques—all without needing deep coding expertise.
+**Solution:** This Shiny application bridges the gap by providing a **fully interactive, intuitive, and reactive** web-based interface for statistical decision-making. It allows users to upload and explore datasets, generate visualizations, run statistical tests, and even apply machine learning techniques -- all without needing deep coding expertise.
 
 ## **Feature Requests & User Stories (Vision)**
 
