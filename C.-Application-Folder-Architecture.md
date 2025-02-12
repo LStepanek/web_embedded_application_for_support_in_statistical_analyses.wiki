@@ -60,8 +60,8 @@ The Shiny app is structured into four main components:
 - **`functions.R`** contains helper functions used for computations.
 - It can connect to:
   - Machine learning models
-  - Cloud storage services
-  - External APIs (e.g., REST endpoints using `{plumber}`)
+  - (optional/nice-to-have, in future) Cloud storage services
+  - (optional/nice-to-have, in future) External APIs (e.g., REST endpoints using `{plumber}`)
 
 
 ### **1.6 Summary**
