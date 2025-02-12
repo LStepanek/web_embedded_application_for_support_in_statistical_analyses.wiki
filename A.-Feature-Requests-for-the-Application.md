@@ -1,3 +1,56 @@
+# **Shiny Application Architecture & Feature Requests**
+
+## **The Problem Statement: Why This Application?**
+**Problem:** Data analysts, researchers, and students often struggle with handling, exploring, and analyzing datasets efficiently without complex programming knowledge. Many existing tools require advanced R scripting, lack interactivity, or fail to support dynamic data exploration. Users need a solution that allows them to **upload, explore, visualize, and analyze data interactively** in a user-friendly web-based environment.
+
+**Solution:** This Shiny application bridges the gap by providing a **fully interactive, intuitive, and reactive** web-based interface for statistical decision-making. It allows users to upload and explore datasets, generate visualizations, run statistical tests, and even apply machine learning techniques—all without needing deep coding expertise.
+
+## **Feature Requests & User Stories (Vision)**
+
+### **User-Oriented Feature Requests**
+These are features that **end-users (data analysts, researchers, students, etc.)** might expect.
+
+#### **Data Management**
+- **Problem:** Users need to work with diverse file formats and manage row names for structured analysis.
+- **Solution:** Upload data from **CSV, Excel, JSON**, and allow users to **select whether the first column is row names**.
+
+#### **Data Exploration & Summary**
+- **Problem:** Users need a quick overview of their dataset and missing values before conducting deeper analysis.
+- **Solution:** Provide **summary statistics (mean, median, SD, min/max, quartiles)** and highlight **missing values**.
+
+#### **Visualization & Plotting**
+- **Problem:** Users require **interactive visualizations** to better understand data distribution and relationships.
+- **Solution:** Implement **histograms, bar charts, scatter plots, regression lines**, and allow **plot exports (PNG, PDF, SVG)**.
+
+#### **Statistical Modeling**
+- **Problem:** Users need basic modeling tools to extract insights from their data.
+- **Solution:** Enable **linear regression, logistic regression, and clustering (K-means, hierarchical clustering)**.
+
+#### **Interactivity & UI Enhancements**
+- **Problem:** Users require a dynamic and easy-to-use UI with **searching, sorting, and filtering capabilities**.
+- **Solution:** Implement **interactive tables with real-time filtering, sorting, and pagination**.
+
+---
+
+### **2. Developer-Oriented Feature Requests**
+These are features that would **improve maintainability, scalability, and performance** of the app.
+
+#### **2.1 Backend & Performance**
+- **Problem:** The application must handle large datasets efficiently without performance bottlenecks.
+- **Solution:** Optimize **data handling using `data.table`**, implement **reactive programming**, and **cache results**.
+
+#### **2.2 Code Maintainability & Testing**
+- **Problem:** Errors in application logic may go undetected without automated testing.
+- **Solution:** Implement **unit tests and integration tests** using `{testthat}` and `{shinytest2}`.
+
+#### **2.3 Deployment & Hosting**
+- **Problem:** The app needs to be easily deployable across multiple environments.
+- **Solution:** Support **ShinyApps.io, AWS, or private Shiny Server hosting** with **SSH-based deployment options**.
+
+#### **2.4 Security & Access Control**
+- **Problem:** The app may be vulnerable to **unauthorized access** and **data breaches**.
+- **Solution:** Implement **HTTPS, authentication, and rate limiting** to ensure secure data handling.
+
 ## **1. User-Oriented Feature Requests**
 These are features that **end-users (data analysts, researchers, students, etc.)** might expect.
 
