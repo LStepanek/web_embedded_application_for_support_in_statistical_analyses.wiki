@@ -49,7 +49,7 @@ The Shiny app is structured into four main components:
   - **Data transformations**
   - **Statistical calculations**
   - **Reactive computations** based on user inputs.
-- It is written in pure R code (for backend), interacting with other parts using shiny framework.
+- It is written in a pure R code (for backend), interacting with other parts using shiny framework.
 - It processes **user inputs from `shinyUI`** and updates the UI dynamically.
 
 
