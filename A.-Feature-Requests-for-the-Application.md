@@ -20,7 +20,7 @@ While Shiny provides an adaptable and extensible approach, alternative solutions
 - **Restricted dataset handling** – Often supports only small datasets and limited file formats.
 - **No advanced customization** – Users cannot integrate domain-specific analyses or external APIs.
 
-#### **(ii) Spreadsheet-Based Tools (Excel, Google Sheets with Add-ons)** ----
+#### **(ii) Spreadsheet-Based Tools (Excel®, Google Sheets with Add-ons)** ----
 **Advantages:**
 - Familiar interface for most users.
 - Built-in statistical functions.
@@ -32,7 +32,7 @@ While Shiny provides an adaptable and extensible approach, alternative solutions
 - **Inefficient for large datasets**.
 - **Not optimized for dashboards and visual reporting**.
 
-#### **(iii) Dedicated Statistical Software (SPSS, SAS, Stata, Jamovi, JASP)** ----
+#### **(iii) Dedicated Statistical Software (SPSS®, SAS®, Stata®, Jamovi, JASP)** ----
 **Advantages:**
 - Comprehensive built-in statistical models and tests.
 - Widely used in academia and industry.
