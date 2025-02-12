@@ -73,7 +73,6 @@ The Shiny app is structured into four main components:
 - The **datasets (`datasets/`)** provide input data.
 - The system may connect to **external services** to enhance functionality.
 
-This structure ensures a **modular, scalable, and well-organized** Shiny application.
 
 
 ---
