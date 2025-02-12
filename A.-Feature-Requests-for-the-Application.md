@@ -1,4 +1,4 @@
-# **Shiny Application Feature Requests, Vision and User Cases**
+# **Shiny Application Feature Requests, Vision and Use Cases**
 
 ## **The Problem Statement: Why This Application?**
 **Problem:** Data analysts, researchers, and students often struggle with handling, exploring, and analyzing datasets efficiently without complex programming knowledge. Many existing tools require advanced R scripting, lack interactivity, or fail to support dynamic data exploration. Users need a solution that allows them to **upload, explore, visualize, and analyze data interactively** in a user-friendly web-based environment.
