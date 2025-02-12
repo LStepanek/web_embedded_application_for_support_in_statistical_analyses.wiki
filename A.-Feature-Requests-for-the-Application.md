@@ -55,7 +55,7 @@ While Shiny provides an adaptable and extensible approach, alternative solutions
 | **Handles Large Datasets** | No | No | Yes | Yes |
 | **Interactive Visualizations** | No | Basic | Yes | Yes |
 | **Extensible with R & APIs** | No | Limited | No | Yes |
-| **Open Source & Free** | Yes | Yes | No | Yes |
+| **Open Source & Free** | Yes | Depends | Usually No | Yes |
 
 #### **Takeaways:**
 - **Compared to online calculators** – This Shiny application is (more) flexible, supports larger datasets, and allows customization.
