@@ -30,13 +30,15 @@ The Shiny app is structured into four main components:
 
 ### **1.1 User Interface (UI)**
 - The **UI layer** interacts with the user, providing inputs and visualizing outputs.
+- It runs -- typically in a web browser -- via common frontend languages such as HTML, CSS, or javascript.
+- It is written using the frontend languages mentioned above, together with shiny framework handlers, enabling transition of the frontend code to a web browser interpreter.
 - It consists of **tabs, plots, tables, and controls**.
 - In the **folder structure**, UI elements are stored in:
   - `tabs/` → Different sections of the application (e.g., `tab_upload.R`, `tab_summary_plots.R`).
   - `www/` → Static assets such as `bootstrap.css` and logos.
 
 ### **1.2 shinyUI (UI Definition Layer)**
-- The **`ui.R`** script defines the overall layout and **reactive elements**.
+- The **`ui.R`** script defines the overall layout and **reactive elements** and is written in R language, its interactivity with other parts is maintained by shiny framework.
 - It bridges **user interactions** with the server, passing input values dynamically.
 - It uses pre-built Shiny components like:
   - `fluidPage()`, `sidebarPanel()`, `mainPanel()`, `DTOutput()` (for tables), etc.
@@ -47,6 +49,7 @@ The Shiny app is structured into four main components:
   - **Data transformations**
   - **Statistical calculations**
   - **Reactive computations** based on user inputs.
+- It is written in pure R code (for backend), interacting with other parts using shiny framework.
 - It processes **user inputs from `shinyUI`** and updates the UI dynamically.
 
 
