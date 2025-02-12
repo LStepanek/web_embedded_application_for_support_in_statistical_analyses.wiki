@@ -45,7 +45,7 @@ While Shiny provides an adaptable and extensible approach, alternative solutions
 - **Limited flexibility for building interactive applications.**
 
 
-### **Comparison of This Shiny Application and Alternative Solutions** ----
+### **Comparison of this Shiny application and alternative solutions** ----
 
 | Feature | Online Calculators | Excel/Google Sheets | Statistical Software | **Shiny Application** |
 |---------|-------------------|--------------------|--------------------|-------------------|
