@@ -1,5 +1,14 @@
 This page provides an overview of the folder and file structure of the Shiny application. The project is organized to ensure **modularity, maintainability, and ease of deployment**.
 
+
+<p align="center">
+    <img
+        src = "https://raw.githubusercontent.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/refs/heads/main/www/app_architecture.png"
+        style = "height:80px;"
+    >
+</p>
+
+
 ## **1. Folder Structure**
 ```
 (root)
