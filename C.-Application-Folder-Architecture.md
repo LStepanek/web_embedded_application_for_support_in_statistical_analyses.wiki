@@ -1,6 +1,8 @@
 This page provides an overview of the folder and file structure of the Shiny application. The project is organized to ensure **modularity, maintainability, and ease of deployment**.
 
 
+## **1. Overview**
+
 <p align="center">
     <img
         src = "https://raw.githubusercontent.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/refs/heads/main/www/app_architecture.png"
@@ -9,7 +11,72 @@ This page provides an overview of the folder and file structure of the Shiny app
 </p>
 
 
-## **1. Folder Structure**
+The Shiny app is structured into four main components:
+
+1.1 **User Interface (UI)**
+
+1.2 **shinyUI (UI Definition Layer)**
+
+1.3 **shinyServer (Backend Processing)**
+
+1.4 **Datasets (Database Layer)**
+
+1.5 **External Services for Functionality**
+
+
+### **1.1 User Interface (UI)**
+- The **UI layer** interacts with the user, providing inputs and visualizing outputs.
+- It consists of **tabs, plots, tables, and controls**.
+- In the **folder structure**, UI elements are stored in:
+  - `tabs/` → Different sections of the application (e.g., `tab_upload.R`, `tab_summary_plots.R`).
+  - `www/` → Static assets such as `bootstrap.css` and logos.
+
+### **1.2 shinyUI (UI Definition Layer)**
+- The **`ui.R`** script defines the overall layout and **reactive elements**.
+- It bridges **user interactions** with the server, passing input values dynamically.
+- It uses pre-built Shiny components like:
+  - `fluidPage()`, `sidebarPanel()`, `mainPanel()`, `DTOutput()` (for tables), etc.
+
+
+### **1.3 shinyServer (Backend Processing)**
+- The **`server.R`** script handles:
+  - **Data transformations**
+  - **Statistical calculations**
+  - **Reactive computations** based on user inputs.
+- It processes **user inputs from `shinyUI`** and updates the UI dynamically.
+
+
+### **1.4 Datasets (Database Layer)**
+- The **`datasets/` folder** contains CSV files used for statistical analysis.
+- Examples of stored datasets:
+  - `mtcars.csv` → Car performance data.
+  - `airquality.csv` → Air pollution measurements.
+  - `npk.csv` → Agricultural data.
+- These datasets are loaded into the app dynamically **based on user selection**.
+
+
+### **1.5 External Services for Functionality**
+- The app may interact with **external APIs, databases, or R packages**.
+- **`functions.R`** contains helper functions used for computations.
+- It can connect to:
+  - Machine learning models
+  - Cloud storage services
+  - External APIs (e.g., REST endpoints using `{plumber}`)
+
+
+### **1.6 Summary**
+- The **UI layer (`tabs/`, `www/`)** enables interaction.
+- The **shinyUI (`ui.R`)** defines layout and passes user inputs.
+- The **shinyServer (`server.R`)** processes logic and updates results.
+- The **datasets (`datasets/`)** provide input data.
+- The system may connect to **external services** to enhance functionality.
+
+This structure ensures a **modular, scalable, and well-organized** Shiny application.
+
+
+---
+
+## **2. Folder Structure**
 ```
 (root)
 │-- datasets
@@ -37,14 +104,14 @@ This page provides an overview of the folder and file structure of the Shiny app
 │-- ui.R
 ```
 
-## **2. Folder Descriptions**
-### **2.1 `datasets/`**
+## **3. Folder Descriptions**
+### **3.1 `datasets/`**
 This folder contains built-in datasets used in the application.
 - `airquality.csv` – Air quality dataset
 - `mtcars.csv` – Motor Trend Car Road Tests dataset
 - `npk.csv` – Classical agricultural experiment dataset
 
-### **2.2 `tabs/`**
+### **3.2 `tabs/`**
 Contains individual script files for different UI tabs in the application.
 - `tab_about.R` – About the application
 - `tab_flowchart.R` – Flowchart visualization
@@ -53,15 +120,15 @@ Contains individual script files for different UI tabs in the application.
 - `tab_summary_plots.R` – Summary of visualized data
 - `tab_upload.R` – Data upload interface
 
-### **2.3 `www/`**
+### **3.3 `www/`**
 Holds **static assets** such as CSS files and images for branding and customization.
 - `bootstrap.css` – Custom styles for the UI
 - `cc_by_nc_nd.png` – License icon
 - `logo_faculty_of_informatics_and_statistics.png` – Faculty of Informatics and Statistics logo
 - `logo_univesity_of_ostrava.png` – University of Ostrava logo
 
-## **3. File Descriptions**
-### **3.1 Main Application Files**
+## **4. File Descriptions**
+### **4.1 Main Application Files**
 - `app.R` – Entry point for the Shiny application.
 - `server.R` – Contains server-side logic, handling reactivity and computations.
 - `ui.R` – Defines the user interface elements and layout.
@@ -69,5 +136,5 @@ Holds **static assets** such as CSS files and images for branding and customizat
 - `functions.R` – Collection of helper functions used throughout the app.
 - `my_counter.Rdata` – Stores persistent session data.
 
-### **3.2 Deployment & Execution**
+### **4.2 Deployment & Execution**
 - `RUN_APP.bat` – Batch script for launching the application on Windows.
