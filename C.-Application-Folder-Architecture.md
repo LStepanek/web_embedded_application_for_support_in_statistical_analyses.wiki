@@ -1,3 +1,5 @@
+# Application Architecture
+
 This page provides an overview of the folder and file structure of the Shiny application. The project is organized to ensure **modularity, maintainability, and ease of deployment**.
 
 
