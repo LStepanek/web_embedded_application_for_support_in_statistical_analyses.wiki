@@ -30,7 +30,7 @@ The Shiny app is structured into five components:
 
 ### **1.1 User Interface (UI)**
 - The **UI layer** interacts with the user, providing inputs and visualizing outputs.
-- It runs -- typically in a web browser -- via common frontend languages such as HTML, CSS, or javascript.
+- It runs -- typically in a web browser -- via common frontend languages such as HTML, CSS, or JavaScript.
 - It is written using the frontend languages mentioned above, together with shiny framework handlers, enabling transition of the frontend code to a web browser interpreter.
 - It consists of **tabs, plots, tables, and controls**.
 - In the **folder structure**, UI elements are stored in:
