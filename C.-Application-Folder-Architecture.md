@@ -13,6 +13,8 @@ This page provides an overview of the folder and file structure of the Shiny app
 </p>
 
 
+Shiny is a web framework for developing web applications (apps). A Shiny app consists of a user interface (UI) and a server functionality (shinyServer). The UI and server is written not only in pure R but can also incorporate JavaScript, CSS, and HTML. The app is served to the client (app user) through a host (Internet Protocol IP address) and port number. The server maintains a WebSocket connection to receive requests from the client. The R session behind the app processes these requests, translating them into the desired interactivity, and returns a response, usually an updated object (such as a plot or a table).
+
 The Shiny app is structured into four main components:
 
 1.1 **User Interface (UI)**
