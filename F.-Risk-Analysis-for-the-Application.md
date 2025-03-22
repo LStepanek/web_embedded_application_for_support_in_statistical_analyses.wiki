@@ -24,6 +24,70 @@ This page provides a **risk analysis** of the Shiny application, identifying pot
 | Hosting Limitations              | Free Shiny servers have usage limits, restricting public access or scaling. | 2             | 70               | 1.4         | Deployment Lead  | Test multiple providers (shinyapps.io, Posit Cloud, self-hosting); (hypothetically) plan upgrade budget.               | ↓ 50% (→ 0.7)             |
 
 
+## **Poorly Specified / Not Met / Unrealistically Defined Requirements**
+
+- **Undefined Non-Functional Requirements (NFR)**
+  - *Details*: Non-functional aspects like performance, scalability, security, or usability are not clearly defined at the beginning.
+  - *Symptoms*: Difficulty evaluating success, unstable architecture, unmet stakeholder expectations.
+  - *Mitigation*: Define key NFRs early; validate them with stakeholders; include them in the backlog and design reviews.
+
+- **Performance Bottlenecks**
+  - *Details*: Requirements around performance are vague or too ambitious, leading to slow responses or high memory usage.
+  - *Symptoms*: Poor user experience, failure under real-world data loads.
+  - *Mitigation*: Optimize reactivity, use efficient data structures (`data.table`), cache results, and consider load-balanced deployment.
+
+- **UI Freezing**
+  - *Details*: Real-time responsiveness or interactive features are expected without accounting for backend processing limits.
+  - *Symptoms*: Unresponsive interface during heavy operations.
+  - *Mitigation*: Use asynchronous processing (e.g., `shiny.futures`), server-side computation, loading indicators.
+
+- **Unrealistic Hosting Expectations**
+  - *Details*: Assumptions are made that the app can be hosted on free or minimal-cost plans without performance trade-offs.
+  - *Symptoms*: Unexpected app downtime, blocked access due to monthly usage caps.
+  - *Mitigation*: Evaluate hosting limits early; plan for scalable hosting (e.g., shinyapps.io Pro, Docker on AWS).
+
+- **Dependency Risks Not Considered in Requirements**
+  - *Details*: No contingency for the sudden discontinuation of a critical library or package.
+  - *Symptoms*: Broken features, inability to deploy or update app.
+  - *Mitigation*: Monitor dependency health, design abstraction layers, identify replacement options proactively.
+
+- **Ambiguous or Incomplete Security Requirements**
+  - *Details*: Assumptions that users won't attempt injection or DoS attacks without defining explicit security constraints.
+  - *Symptoms*: Vulnerability to code injection or server overload.
+  - *Mitigation*: Sanitize inputs, implement rate-limiting, follow secure coding practices.
+
+- **Data Upload Limitations Ignored**
+  - *Details*: No requirement boundaries set for file size, format, or validation logic.
+  - *Symptoms*: Crashes or excessive memory usage during uploads.
+  - *Mitigation*: Define file constraints and implement client/server-side checks.
+
+- **Browser Compatibility Not Specified**
+  - *Details*: UI requirements assume universal browser compatibility without defining supported platforms.
+  - *Symptoms*: Layout/UI breaks in some browsers.
+  - *Mitigation*: Define supported browsers and test early across platforms.
+
+- **Inadequate Error Handling Requirements**
+  - *Details*: Lack of specifications for user feedback or how the app should respond to invalid input.
+  - *Symptoms*: Users confused by silent failures or missing messages.
+  - *Mitigation*: Design and document error-handling scenarios; validate via usability testing.
+
+- **Unclear Expectations Around Team Availability and Roles**
+  - *Details*: Assumes availability of key developers (e.g., Lubomír) or balanced contributions without formal role definitions.
+  - *Symptoms*: Project delays due to key personnel absence or workload imbalance.
+  - *Mitigation*: Cross-training, role documentation, and project tracking tools.
+
+- **Lack of Specification for Version Control and Data Backup**
+  - *Details*: Project requirements don’t define how data versions are managed or user progress is stored.
+  - *Symptoms*: Lost work, confusion over code versions or results.
+  - *Mitigation*: Define Git strategy, autosave features, and data export functionality.
+
+- **No User-Focused Requirement Specification**
+  - *Details*: App assumes correct use by informed users without accounting for misuse or misunderstanding.
+  - *Symptoms*: User errors, invalid analyses, frustration.
+  - *Mitigation*: Provide clear instructions, validate inputs, and use tooltips or onboarding flows.
+
+
+
 ---
 
 EDIT: The version below is the risk analysis as of February, 2025.
