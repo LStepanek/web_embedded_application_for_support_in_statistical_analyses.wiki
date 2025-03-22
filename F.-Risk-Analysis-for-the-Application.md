@@ -92,6 +92,8 @@ This page provides a **risk analysis** of the Shiny application, identifying pot
 
 EDIT: The version below is the risk analysis as of February, 2025.
 
+<del>
+
 ## **1. Technical Risks**
 
 | Risk | Priority | Potential Symptoms | Plan for Mitigation | Mitigation Effectiveness (%) |
@@ -135,3 +137,5 @@ EDIT: The version below is the risk analysis as of February, 2025.
 - **Cloudflare DoS Protection Reports:** [(Cloudflare Security)](https://www.cloudflare.com/ddos/)
 
 These sources provide the basis for risk assessment and mitigation strategies. The effectiveness of mitigation measures is subject to real-world conditions and implementation quality.
+
+</del>
