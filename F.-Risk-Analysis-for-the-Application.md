@@ -6,7 +6,7 @@ This page provides a **risk analysis** of the Shiny application, identifying pot
 
 ## Project Risks
 
-| Risk Name                  | Description                                                           | Impact (1–3) | Probability (%) | Importance | Owners       | Plan for Mitigation                                                                 | Mitigation Effectiveness |
+| Risk Name                  | Description                                                           | Impact (1–3) | Probability (%) | Importance (higher = more severe) | Owners       | Plan for Mitigation                                                                 | Mitigation Effectiveness |
 |---------------------------|-----------------------------------------------------------------------|---------------|------------------|-------------|--------------|--------------------------------------------------------------------------------------|---------------------------|
 | Loss of a Team Member     | A team member becomes unavailable permanently or for a long time.     | 3             | 50               | 1.5         | Entire Team  | Document processes, shared codebase, regular backups, task rotation.               | ↓ 60% (→ 0.6)             |
 | Inability to Meet Deadlines | Time constraints across the team lead to delays.                    | 3             | 80               | 2.4         | Entire Team  | Break work into sprints, prioritize core features, assign time buffers.            | ↓ 50% (→ 1.2)             |
@@ -16,7 +16,7 @@ This page provides a **risk analysis** of the Shiny application, identifying pot
 
 ## Product Risks
 
-| Risk Name                        | Description                                                                 | Impact (1–3) | Probability (%) | Importance | Owners         | Plan for Mitigation                                                                                  | Mitigation Effectiveness |
+| Risk Name                        | Description                                                                 | Impact (1–3) | Probability (%) | Importance (higher = more severe) | Owners         | Plan for Mitigation                                                                                  | Mitigation Effectiveness |
 |----------------------------------|-----------------------------------------------------------------------------|---------------|------------------|-------------|------------------|--------------------------------------------------------------------------------------------------------|---------------------------|
 | Competitive Software Emerges     | A similar or better app reduces relevance of your solution.                | 2             | 50               | 1.0         | Entire Team      | Highlight unique features; adapt quickly; focus on niche value.                                      | ↓ 60% (→ 0.4)             |
 | Poor Architecture Design         | Weak backend or UI design makes future improvements hard.                  | 3             | 50               | 1.5         | Development Lead | Conduct architecture reviews; apply modular design; consult best practices.                           | ↓ 66% (→ 0.51)            |
