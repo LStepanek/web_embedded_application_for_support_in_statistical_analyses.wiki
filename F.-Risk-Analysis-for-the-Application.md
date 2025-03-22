@@ -1,8 +1,31 @@
-This page provides a **risk analysis** of the Shiny application, identifying potential **technical, security, and operational risks**, along with their **mitigation strategies** and estimated **mitigation effectiveness**.
+This page provides a **risk analysis** of the Shiny application, identifying potential **project and product risks**, along with their **mitigation strategies** and estimated **mitigation effectiveness**.
 
 **Note:** The risks, impacts, and mitigation effectiveness ratios are **estimates** derived from industry standards, best practices, and published sources, particularly NIST 800-30. Actual effectiveness may vary depending on the implementation and environment.
 
 ---
+
+## Project Risks
+
+| Risk Name                  | Description                                                           | Impact (1–3) | Probability (%) | Importance | Owners       | Plan for Mitigation                                                                 | Mitigation Effectiveness |
+|---------------------------|-----------------------------------------------------------------------|---------------|------------------|-------------|--------------|--------------------------------------------------------------------------------------|---------------------------|
+| Loss of a Team Member     | A team member becomes unavailable permanently or for a long time.     | 3             | 50               | 1.5         | Entire Team  | Document processes, shared codebase, regular backups, task rotation.               | ↓ 60% (→ 0.6)             |
+| Inability to Meet Deadlines | Time constraints across the team lead to delays.                    | 3             | 80               | 2.4         | Entire Team  | Break work into sprints, prioritize core features, assign time buffers.            | ↓ 50% (→ 1.2)             |
+| Unbalanced Team Activity  | Disparity in workload distribution leads to delays and frustration.   | 2             | 70               | 1.4         | Entire Team  | Agile retrospectives, progress tracking, equal task assignment.                    | ↓ 70% (→ 0.42)            |
+| Ineffective Communication | Misunderstandings or missed updates cause redundant or faulty work.   | 3             | 60               | 1.8         | Entire Team  | Weekly syncs, use shared tools (e.g., Teams, WhatsApp), and written records.         | ↓ 70% (→ 0.54)            |
+
+## Product Risks
+
+| Risk Name                        | Description                                                                 | Impact (1–3) | Probability (%) | Importance | Owners         | Plan for Mitigation                                                                                  | Mitigation Effectiveness |
+|----------------------------------|-----------------------------------------------------------------------------|---------------|------------------|-------------|------------------|--------------------------------------------------------------------------------------------------------|---------------------------|
+| Competitive Software Emerges     | A similar or better app reduces relevance of your solution.                | 2             | 50               | 1.0         | Entire Team      | Highlight unique features; adapt quickly; focus on niche value.                                      | ↓ 60% (→ 0.4)             |
+| Poor Architecture Design         | Weak backend or UI design makes future improvements hard.                  | 3             | 50               | 1.5         | Development Lead | Conduct architecture reviews; apply modular design; consult best practices.                           | ↓ 66% (→ 0.51)            |
+| Dependency on Unsustained Library | A critical R package is no longer maintained.                              | 3             | 40               | 1.2         | Developers       | Track library activity; reduce library dependency by means of writing a low-level, mostly library-independent code, reduce tight coupling; identify backup options early.                         | ↓ 50% (→ 0.6)             |
+| Hosting Limitations              | Free Shiny servers have usage limits, restricting public access or scaling. | 2             | 70               | 1.4         | Deployment Lead  | Test multiple providers (shinyapps.io, Posit Cloud, self-hosting); (hypothetically) plan upgrade budget.               | ↓ 50% (→ 0.7)             |
+
+
+---
+
+EDIT: The version below is the risk analysis as of February, 2025.
 
 ## **1. Technical Risks**
 
