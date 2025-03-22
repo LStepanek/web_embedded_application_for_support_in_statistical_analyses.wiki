@@ -12,6 +12,7 @@ This page provides a **risk analysis** of the Shiny application, identifying pot
 | Inability to Meet Deadlines | Time constraints across the team lead to delays.                    | 3             | 80               | 2.4         | Entire Team  | Break work into sprints, prioritize core features, assign time buffers.            | ↓ 50% (→ 1.2)             |
 | Unbalanced Team Activity  | Disparity in workload distribution leads to delays and frustration.   | 2             | 70               | 1.4         | Entire Team  | Agile retrospectives, progress tracking, equal task assignment.                    | ↓ 70% (→ 0.42)            |
 | Ineffective Communication | Misunderstandings or missed updates cause redundant or faulty work.   | 3             | 60               | 1.8         | Entire Team  | Weekly syncs, use shared tools (e.g., Teams, WhatsApp), and written records.         | ↓ 70% (→ 0.54)            |
+| Key R Developer Unavailable | Lubomír, who is central to R/Shiny development, would become unavailable. | 3             | 20               | 0.6         | Lubomír, Entire Team | Cross-train other members; ensure knowledge sharing and code review routines.       | ↓ 70% (→ 0.18)            |
 
 ## Product Risks
 
