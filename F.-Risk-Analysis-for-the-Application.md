@@ -13,7 +13,7 @@ This page provides a **risk analysis** of the Shiny application, identifying pot
 | Unbalanced Team Activity  | Disparity in workload distribution leads to delays and frustration.   | 2             | 70               | 1.4         | Entire Team  | Agile retrospectives, progress tracking, equal task assignment.                    | ↓ 70% (→ 0.42)            |
 | Ineffective Communication | Misunderstandings or missed updates cause redundant or faulty work.   | 3             | 60               | 1.8         | Entire Team  | Weekly syncs, use shared tools (e.g., Teams, WhatsApp), and written records.         | ↓ 70% (→ 0.54)            |
 | Key R Developer Unavailable | Lubomír, who is central to R/Shiny development, would become unavailable. | 3             | 20               | 0.6         | Entire Team | Cross-train other members; ensure knowledge sharing and code review routines.       | ↓ 70% (→ 0.18)            |
-| New Team Member Integration | A new member joins the team but may slow development during onboarding.    | 2             | 20               | 0.4         | Entire Team  | Share knowledge, maintain clear documentation, regular meetings, and use pair programming for onboarding.  | ↓ 50% (→ 0.2)             |
+| New Team Member Integration | A new member joins the team but may slow development during onboarding.    | 2             | 20               | 0.4         | Entire Team  | Share knowledge, maintain clear documentation, regular meetings, use pair programming for onboarding, delegate non-critical tasks.  | ↓ 50% (→ 0.2)             |
 
 ## Product Risks
 
