@@ -7,8 +7,8 @@ This page provides an overview of the folder and file structure of the Shiny app
 
 <p align="center">
     <img
-        src = "https://raw.githubusercontent.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/refs/heads/main/www/app_architecture.png"
-        style = "height:80px;"
+        src = "https://raw.githubusercontent.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/refs/heads/main/www/app_architecture_march_2025.png"
+        style = "height:60px;"
     >
 </p>
 
