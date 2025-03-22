@@ -129,6 +129,7 @@ EDIT: The version below is the risk analysis as of February, 2025.
 - **Moderate Risks:** User errors, UI freezing, data upload limits, data loss.
 - **Low Risks:** Browser compatibility, hosting downtime (if managed properly).
 
+</del>
 ---
 
 ## **5. Sources and References**
@@ -138,4 +139,3 @@ EDIT: The version below is the risk analysis as of February, 2025.
 
 These sources provide the basis for risk assessment and mitigation strategies. The effectiveness of mitigation measures is subject to real-world conditions and implementation quality.
 
-</del>
