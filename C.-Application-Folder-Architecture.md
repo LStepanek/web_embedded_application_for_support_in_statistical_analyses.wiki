@@ -97,16 +97,25 @@ The Shiny app is structured into five components:
 │   │-- supermarket_sales.xlsx
 │-- tabs
 │   │-- tab_about.R
+│   │-- tab_ai_insight.R
+│   │-- tab_anova.R
 │   │-- tab_flowchart.R
 │   │-- tab_introduction.R
-│   │-- tab_method_2.R
+│   │-- tab_mann_whitney.R
+│   │-- tab_paired_t_test.R
+│   │-- tab_paired_wilcoxon.R
 │   │-- tab_summary_plots.R
+│   │-- tab_two_sample_t_test.R
 │   │-- tab_upload.R
 │-- www
-│   │-- bootstrap.css
-│   │-- cc_by_nc_nd.png
-│   │-- logo_faculty_of_informatics_and_statistics.png
-│   │-- logo_univesity_of_ostrava.png
+│   │-- images
+│   │   |-- cc_by_nc_nd.png
+│   │   |-- flowchart.svg
+│   │   |-- logo_faculty_of_informatics_and_statistics.png
+│   │   |-- logo_univesity_of_ostrava.png
+│   |-- favicon.png
+│   |-- functions.js
+│   |-- styles.css
 │-- app.R
 │-- functions.R
 │-- global.R
@@ -119,25 +128,39 @@ The Shiny app is structured into five components:
 ## **3. Folder Descriptions**
 ### **3.1 `datasets/`**
 This folder contains built-in datasets used in the application.
-- `airquality.csv` – Air quality dataset
-- `mtcars.csv` – Motor Trend Car Road Tests dataset
-- `npk.csv` – Classical agricultural experiment dataset
+- `airquality.csv` → Air pollution measurements.
+- `house-prices.json` → Housing prices with various features and attributes.
+- `mtcars.csv` → Car performance data.
+- `patients_before_after.csv` → Patients' HbA1c and triglyceride levels before, after, and at follow-up.
+- `npk.csv` → Agricultural data.
+- `supermarket_sales.xlsx` → Sales dataset from a supermarket, covering three months.
+
 
 ### **3.2 `tabs/`**
 Contains individual script files for different UI tabs in the application.
 - `tab_about.R` – About the application
+- `tab_ai_insight.R` – AI-powered data insights
+- `tab_anova.R` – Analysis of variance (ANOVA)
 - `tab_flowchart.R` – Flowchart visualization
 - `tab_introduction.R` – Introduction section
-- `tab_method_2.R` – Methodology -- 2nd variant (a demo tab)
+- `tab_mann_whitney.R` – Mann–Whitney test
+- `tab_paired_t_test.R` – Paired t-test
+- `tab_paired_wilcoxon.R` – Paired Wilcoxon test
 - `tab_summary_plots.R` – Summary of visualized data
+- `tab_two_sample_t_test.R` – Two-sample t-test
 - `tab_upload.R` – Data upload interface
 
+
 ### **3.3 `www/`**
-Holds **static assets** such as CSS files and images for branding and customization.
-- `bootstrap.css` – Custom styles for the UI
+Holds **static assets** such as CSS, JS files and images for branding and customization.
 - `cc_by_nc_nd.png` – License icon
+- `favicon.png` – Icon displayed in browser tabs and bookmarks
+- `flowchart.svg` - Decision-making flowchart
+- `functions.js` – Custom JavaScript functions used across the app
 - `logo_faculty_of_informatics_and_statistics.png` – Faculty of Informatics and Statistics logo
 - `logo_univesity_of_ostrava.png` – University of Ostrava logo
+- `styles.css` – Custom CSS styles for layout, colors, and UI components
+
 
 ## **4. File Descriptions**
 ### **4.1 Main Application Files**
@@ -150,3 +173,5 @@ Holds **static assets** such as CSS files and images for branding and customizat
 
 ### **4.2 Deployment & Execution**
 - `RUN_APP.bat` – Batch script for launching the application on Windows.
+- `RUN_APP.sh` – Batch script for launching the application on Linux.
+
