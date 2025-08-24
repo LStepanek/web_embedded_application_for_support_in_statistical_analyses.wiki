@@ -95,6 +95,9 @@ The Shiny app is structured into five components:
 │   │-- patients_before_after.csv
 │   │-- npk.csv
 │   │-- supermarket_sales.xlsx
+│-- helpers
+│   │-- RUN_APP.bat
+│   │-- RUN_APP.sh
 │-- tabs
 │   │-- tab_about.R
 │   │-- tab_ai_insight.R
@@ -120,7 +123,6 @@ The Shiny app is structured into five components:
 │-- functions.R
 │-- global.R
 │-- my_counter.Rdata
-│-- RUN_APP.bat
 │-- server.R
 │-- ui.R
 ```
