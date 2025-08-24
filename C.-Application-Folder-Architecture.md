@@ -56,9 +56,12 @@ The Shiny app is structured into five components:
 ### **1.4 Datasets (Database Layer)**
 - The **`datasets/` folder** contains CSV files used for statistical analysis.
 - Examples of stored datasets:
-  - `mtcars.csv` → Car performance data.
   - `airquality.csv` → Air pollution measurements.
+  - `house-prices.json` → Housing prices with various features and attributes.
+  - `mtcars.csv` → Car performance data.
+  - `patients_before_after.csv` → Patients' HbA1c and triglyceride levels before, after, and at follow-up.
   - `npk.csv` → Agricultural data.
+  - `supermarket_sales.xlsx` → Sales dataset from a supermarket, covering three months.
 - These datasets are loaded into the app dynamically **based on user selection**.
 
 
@@ -87,8 +90,11 @@ The Shiny app is structured into five components:
 (root)
 │-- datasets
 │   │-- airquality.csv
+│   │-- house-prices.json
 │   │-- mtcars.csv
+│   │-- patients_before_after.csv
 │   │-- npk.csv
+│   │-- supermarket_sales.xlsx
 │-- tabs
 │   │-- tab_about.R
 │   │-- tab_flowchart.R
