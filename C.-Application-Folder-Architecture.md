@@ -71,13 +71,14 @@ The Shiny app is structured into five components:
 - It can connect to:
   - Machine learning models
   - (optional/nice-to-have, in future) Cloud storage services
-  - (optional/nice-to-have, in future) External APIs (e.g., REST endpoints using `{plumber}`)
+  - (optional/nice-to-have, in future) External APIs (e.g., REST endpoints)
 
 
 ### **1.6 Summary**
 - The **UI layer (`tabs/`, `www/`)** enables interaction.
 - The **shinyUI (`ui.R`)** defines layout and passes user inputs.
 - The **shinyServer (`server.R`)** processes logic and updates results.
+- The **shinyServer** (`server/`) contains modular server logic, with each file handling a specific tab or statistical method.
 - The **datasets (`datasets/`)** provide input data.
 - The system may connect to **external services** to enhance functionality.
 
@@ -98,6 +99,8 @@ The Shiny app is structured into five components:
 │-- helpers
 │   │-- RUN_APP.bat
 │   │-- RUN_APP.sh
+│-- server
+│   │-- 
 │-- tabs
 │   │-- tab_about.R
 │   │-- tab_ai_insight.R
@@ -122,7 +125,6 @@ The Shiny app is structured into five components:
 │-- app.R
 │-- functions.R
 │-- global.R
-│-- my_counter.Rdata
 │-- server.R
 │-- ui.R
 ```
@@ -138,7 +140,21 @@ This folder contains built-in datasets used in the application.
 - `supermarket_sales.xlsx` → Sales dataset from a supermarket, covering three months.
 
 
-### **3.2 `tabs/`**
+### **3.2 `server/`**
+Contains individual server-side script files handling reactive and output logic for each tab or statistical method in the application.
+- `server_about.R` – Server logic for the About tab (currently unused)
+- `server_ai_insight.R` – Processes AI-powered data insights and renders outputs
+- `server_data_upload.R` – Handles data upload, parsing, and storage in shared reactive variable
+- `server_flowchart.R` – Server logic for the Decision-making flowchart tab (currently unused)
+- `server_introduction.R` – Server logic for the Introduction tab (currently unused)
+- `server_method_anova.R` – Performs ANOVA calculations and renders results
+- `server_method_mann_whitney.R` –  Performs Mann–Whitney test calculations and outputs
+- `server_method_paired_t_test.R` – Executes paired t-test and renders results
+- `server_method_paired_wilcoxon.R` – Executes paired Wilcoxon test and renders results
+- `server_method_summary_plots.R` – Generates summary plots and visualizations
+- `server_method_two_sample_t_test.R` – Executes two-sample t-test calculations and outputs
+
+### **3.3 `tabs/`**
 Contains individual script files for different UI tabs in the application.
 - `tab_about.R` – About the application
 - `tab_ai_insight.R` – AI-powered data insights
@@ -153,7 +169,7 @@ Contains individual script files for different UI tabs in the application.
 - `tab_upload.R` – Data upload interface
 
 
-### **3.3 `www/`**
+### **3.4 `www/`**
 Holds **static assets** such as CSS, JS files and images for branding and customization.
 - `cc_by_nc_nd.png` – License icon
 - `favicon.png` – Icon displayed in browser tabs and bookmarks
