@@ -5,13 +5,7 @@ This page provides an overview of the folder and file structure of the Shiny app
 
 ## **1. Overview**
 
-<p align="center">
-    <img
-        src = "https://raw.githubusercontent.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/refs/heads/main/www/images/app_architecture_august_2025.png"
-        style = "height:30px;"
-    >
-</p>
-
+[![Architecture](https://raw.githubusercontent.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/refs/heads/main/www/images/app_architecture_august_2025.png)](https://raw.githubusercontent.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/refs/heads/main/www/images/app_architecture_august_2025.png)
 
 **Shiny is a web framework for developing web applications (apps).** A Shiny app consists of a user interface (UI) and a server functionality (shinyServer). The UI and server is written not only in pure R but can also incorporate JavaScript, CSS, and HTML. The app is served to the client (app user) through a host (Internet Protocol IP address) and port number. The server maintains a WebSocket connection to receive requests from the client. The R session behind the app processes these requests, translating them into the desired interactivity, and returns a response, usually an updated object (such as a plot or a table). The Shiny framework essentially ensures good communication between the violet and white components in the diagram above.
 
