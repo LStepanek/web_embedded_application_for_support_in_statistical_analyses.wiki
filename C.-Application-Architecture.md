@@ -45,12 +45,12 @@ The Shiny app is structured into five components:
 
 ### **1.3 shinyServer (Backend Processing)**
 - The **`server.R`** script handles:
+  With the modular architecture, **server.R calls individual files from the `server/` directory**, each containing specific server-side logic for a tab or statistical method. These modules handle the detailed computations, observers, and reactive outputs, keeping the backend organized and maintainable.
   - **Data transformations**
   - **Statistical calculations**
   - **Reactive computations** based on user inputs.
 - It is written in a pure R code (for backend), interacting with other parts using shiny framework.
 - It processes **user inputs from `shinyUI`** and updates the UI dynamically.
-With the modular architecture, **server.R calls individual files from the `server/` directory**, each containing specific server-side logic for a tab or statistical method. These modules handle the detailed computations, observers, and reactive outputs, keeping the backend organized and maintainable.
 
 ### **1.4 Datasets (Database Layer)**
 - The **`datasets/` folder** contains CSV files used for statistical analysis.
