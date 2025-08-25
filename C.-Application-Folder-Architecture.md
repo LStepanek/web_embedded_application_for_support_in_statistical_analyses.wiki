@@ -30,12 +30,12 @@ The Shiny app is structured into five components:
 
 ### **1.1 User Interface (UI)**
 - The **UI layer** interacts with the user, providing inputs and visualizing outputs.
-- It runs -- typically in a web browser -- via common frontend languages such as HTML, CSS, or JavaScript.
+- It runs -- typically in a web browser -- via common frontend languages such as HTML, CSS, and JavaScript.
 - It is written using the frontend languages mentioned above, together with shiny framework handlers, enabling transition of the frontend code to a web browser interpreter.
 - It consists of **tabs, plots, tables, and controls**.
 - In the **folder structure**, UI elements are stored in:
   - `tabs/` → Different sections of the application (e.g., `tab_upload.R`, `tab_summary_plots.R`).
-  - `www/` → Static assets such as `bootstrap.css` and logos.
+  - `www/` → Static assets such as `styles.css` and logos.
 
 ### **1.2 shinyUI (UI Definition Layer)**
 - The **`ui.R`** script defines the overall layout and **reactive elements** and is written in R language, its interactivity with other parts is maintained by shiny framework.
@@ -51,6 +51,7 @@ The Shiny app is structured into five components:
   - **Reactive computations** based on user inputs.
 - It is written in a pure R code (for backend), interacting with other parts using shiny framework.
 - It processes **user inputs from `shinyUI`** and updates the UI dynamically.
+With the modular architecture, **server.R calls individual files from the `server/` directory**, each containing specific server-side logic for a tab or statistical method. These modules handle the detailed computations, observers, and reactive outputs, keeping the backend organized and maintainable.
 
 
 ### **1.4 Datasets (Database Layer)**
@@ -78,7 +79,7 @@ The Shiny app is structured into five components:
 - The **UI layer (`tabs/`, `www/`)** enables interaction.
 - The **shinyUI (`ui.R`)** defines layout and passes user inputs.
 - The **shinyServer (`server.R`)** processes logic and updates results.
-- The **shinyServer** (`server/`) contains modular server logic, with each file handling a specific tab or statistical method.
+  - The `server/` folder contains modular server logic, with each file handling a specific tab or statistical method.
 - The **datasets (`datasets/`)** provide input data.
 - The system may connect to **external services** to enhance functionality.
 
@@ -139,7 +140,6 @@ This folder contains built-in datasets used in the application.
 - `npk.csv` → Agricultural data.
 - `supermarket_sales.xlsx` → Sales dataset from a supermarket, covering three months.
 
-
 ### **3.2 `server/`**
 Contains individual server-side script files handling reactive and output logic for each tab or statistical method in the application.
 - `server_about.R` – Server logic for the About tab (currently unused)
@@ -167,7 +167,6 @@ Contains individual script files for different UI tabs in the application.
 - `tab_summary_plots.R` – Summary of visualized data
 - `tab_two_sample_t_test.R` – Two-sample t-test
 - `tab_upload.R` – Data upload interface
-
 
 ### **3.4 `www/`**
 Holds **static assets** such as CSS, JS files and images for branding and customization.
