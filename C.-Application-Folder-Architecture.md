@@ -43,7 +43,6 @@ The Shiny app is structured into five components:
 - It uses pre-built Shiny components like:
   - `fluidPage()`, `sidebarPanel()`, `mainPanel()`, `DTOutput()` (for tables), etc.
 
-
 ### **1.3 shinyServer (Backend Processing)**
 - The **`server.R`** script handles:
   - **Data transformations**
@@ -52,7 +51,6 @@ The Shiny app is structured into five components:
 - It is written in a pure R code (for backend), interacting with other parts using shiny framework.
 - It processes **user inputs from `shinyUI`** and updates the UI dynamically.
 With the modular architecture, **server.R calls individual files from the `server/` directory**, each containing specific server-side logic for a tab or statistical method. These modules handle the detailed computations, observers, and reactive outputs, keeping the backend organized and maintainable.
-
 
 ### **1.4 Datasets (Database Layer)**
 - The **`datasets/` folder** contains CSV files used for statistical analysis.
@@ -65,15 +63,13 @@ With the modular architecture, **server.R calls individual files from the `serve
   - `supermarket_sales.xlsx` → Sales dataset from a supermarket, covering three months.
 - These datasets are loaded into the app dynamically **based on user selection**.
 
-
 ### **1.5 External Services for Functionality**
 - The app may interact with **external APIs, databases, or R packages**.
-- **`functions.R`** contains helper functions used for computations.
 - It can connect to:
   - Machine learning models
   - (optional/nice-to-have, in future) Cloud storage services
   - (optional/nice-to-have, in future) External APIs (e.g., REST endpoints)
-
+- Currently, the app uses **OpenAI REST API**, providing AI-powered data analysis and insights.
 
 ### **1.6 Summary**
 - The **UI layer (`tabs/`, `www/`)** enables interaction.
@@ -82,7 +78,6 @@ With the modular architecture, **server.R calls individual files from the `serve
   - The `server/` folder contains modular server logic, with each file handling a specific tab or statistical method.
 - The **datasets (`datasets/`)** provide input data.
 - The system may connect to **external services** to enhance functionality.
-
 
 
 ---
@@ -98,10 +93,21 @@ With the modular architecture, **server.R calls individual files from the `serve
 │   │-- npk.csv
 │   │-- supermarket_sales.xlsx
 │-- helpers
+│   │-- check_lintr.cmd
 │   │-- RUN_APP.bat
 │   │-- RUN_APP.sh
 │-- server
-│   │-- 
+│   │-- server_about.R
+│   │-- server_ai_insight.R
+│   │-- server_data_upload.R
+│   │-- server_flowchart.R
+│   │-- server_introduction.R
+│   │-- server_method_anova.R
+│   │-- server_method_mann_whitney.R
+│   │-- server_method_paired_t_test.R
+│   │-- server_method_paired_wilcoxon.R
+│   │-- server_method_summary_plots.R
+│   │-- server_method_two_sample_t_test.R
 │-- tabs
 │   │-- tab_about.R
 │   │-- tab_ai_insight.R
@@ -131,6 +137,7 @@ With the modular architecture, **server.R calls individual files from the `serve
 ```
 
 ## **3. Folder Descriptions**
+
 ### **3.1 `datasets/`**
 This folder contains built-in datasets used in the application.
 - `airquality.csv` → Air pollution measurements.
@@ -189,6 +196,7 @@ Holds **static assets** such as CSS, JS files and images for branding and custom
 - `my_counter.Rdata` – Stores persistent session data.
 
 ### **4.2 Deployment & Execution**
+- `check_lintr.cmd` – Batch script for checking R code style on Windows.
 - `RUN_APP.bat` – Batch script for launching the application on Windows.
 - `RUN_APP.sh` – Batch script for launching the application on Linux.
 
