@@ -1,4 +1,4 @@
-This page provides a **risk analysis** of the Shiny application, identifying potential **project and product risks**, along with their **mitigation strategies** and estimated **mitigation effectiveness**.
+This page provides a **risk analysis** of the Shiny application, identifying potential risks, along with their **mitigation strategies** and estimated **mitigation effectiveness**.
 
 **Note:** The risks, impacts, and mitigation effectiveness ratios are **estimates** derived from industry standards, best practices, and published sources, particularly NIST 800-30. Actual effectiveness may vary depending on the implementation and environment.
 
