@@ -4,27 +4,25 @@ This page provides a **risk analysis** of the Shiny application, identifying pot
 
 ---
 
-## Project Risks
+### Risk List
 
-| Risk Name                  | Description                                                           | Impact (1–3) | Probability (%) | Importance (higher = more severe) | Owners       | Plan for Mitigation                                                                 | Mitigation Effectiveness |
-|---------------------------|-----------------------------------------------------------------------|---------------|------------------|-------------|--------------|--------------------------------------------------------------------------------------|---------------------------|
-| Loss of a Team Member     | A team member becomes unavailable permanently or for a long time.     | 3             | 50               | 1.5         | Entire Team  | Document processes, shared codebase, regular backups, task rotation.               | ↓ 60% (→ 0.6)             |
-| Inability to Meet Deadlines | Time constraints across the team lead to delays.                    | 3             | 80               | 2.4         | Entire Team  | Break work into sprints, prioritize core features, assign time buffers.            | ↓ 50% (→ 1.2)             |
-| Unbalanced Team Activity  | Disparity in workload distribution leads to delays and frustration.   | 2             | 70               | 1.4         | Entire Team  | Agile retrospectives, progress tracking, equal task assignment.                    | ↓ 70% (→ 0.42)            |
-| Ineffective Communication | Misunderstandings or missed updates cause redundant or faulty work.   | 3             | 60               | 1.8         | Entire Team  | Weekly syncs, use shared tools (e.g., Teams, WhatsApp), and written records.         | ↓ 70% (→ 0.54)            |
-| Key R Developer Unavailable | Lubomír, who is central to R/Shiny development, would become unavailable. | 3             | 20               | 0.6         | Entire Team | Cross-train other members; ensure knowledge sharing and code review routines.       | ↓ 70% (→ 0.18)            |
-| New Team Member Integration | A new member joins the team but may slow development during onboarding.    | 2             | 20               | 0.4         | Entire Team  | Share knowledge, maintain clear documentation, regular meetings, use pair programming, mentoring and shadowing for onboarding, delegate non-critical tasks.  | ↓ 50% (→ 0.2)             |
+| **Risk Name** | **Description** | **Impact (1–3)** | **Probability (%)** | **Importance** | **Owners** | **Plan for Mitigation** | **Mitigation Effectiveness** |
+|---------------|-----------------|------------------|----------------------|----------------|-------------|--------------------------|------------------------------|
+| Unclear Mid-term Planning | While deadlines are met, tasks 2+ months ahead are often unclear, which may affect prioritization and load balancing. | 2 | 50 | 1.0 | Entire Team | Improve planning horizon: define rough goals for 2+ months ahead in Confluence, with fortnightly revisions. Maintain 4-week backlog preview. | ↓ 60% (→ 0.4) |
+| Loss of a Team Member | A team member becomes permanently or long-term unavailable (e.g., due to illness, departure). | 3 | 30 | 0.9 | Entire Team | Document all procedures; maintain shared codebase and version control; rotate key roles. | ↓ 70% (→ 0.27) |
+| Uneven Team Activity | Disproportionate workload causes inefficiencies or burnout. | 2 | 40 | 0.8 | Entire Team | Monitor via sprint reviews; use burndown charts and task rotation; mentor less active members. | ↓ 75% (→ 0.2) |
+| Ineffective Communication | Miscommunication leads to delays or redundant work. | 2 | 40 | 0.8 | Entire Team | Weekly 30-min syncs with agenda; write key decisions to Confluence; use consistent Teams/WhatsApp thread. | ↓ 75% (→ 0.2) |
+| Incomplete Onboarding for Newcomers | New team member slows down development during onboarding. | 2 | 10 | 0.2 | Lead Developer | Assign "read this first" Confluence page; provide starter tasks; give access to key repositories and prior code. Encourage async learning. | ↓ 50% (→ 0.1) |
+| Integration of New Team Member with R Framework | A new team member (e.g., Milan) unfamiliar with the existing R framework and Shiny structure needs time to contribute. | 2 | 20 | 0.4 | R Lead | Provide Milan-specific Confluence walkthrough, point to examples, use pair programming, and prioritize internal dev stories for practice. | ↓ 70% (→ 0.12) |
+| Dependency on Critical Library | Core functionality relies on an R package that may become unsupported or break. | 3 | 30 | 0.9 | Developers | Monitor library updates (e.g., GitHub activity); minimize tight coupling; build fallback solutions for critical features. Run monthly security & compatibility scan. | ↓ 60% (→ 0.36) |
+| Hosting Limitations | Free-tier Shiny server limits uptime and concurrent usage. | 2 | 50 | 1.0 | Deployment Lead | Assess upgrade paths (shinyapps.io, Posit Cloud, VPS); include potential costs in budget proposal. | ↓ 60% (→ 0.4) |
+| Competitive Solutions Appear | Similar or better applications might reduce the relevance of our app. | 2 | 30 | 0.6 | Entire Team | Monitor competitor features quarterly; highlight unique selling points in README and documentation. Be ready to pivot toward niche use-cases. | ↓ 60% (→ 0.24) |
+| Temporary Absence of Key Developer | A key developer (e.g., for R/Shiny) is unavailable short-term due to conference or other duties. | 2 | 30 | 0.6 | R Lead + Backup | Assign temporary backup contact before absences; ensure availability of documentation and issue tickets; plan deliverables before/after absences. | ↓ 80% (→ 0.12) |
 
-## Product Risks
-
-| Risk Name                        | Description                                                                 | Impact (1–3) | Probability (%) | Importance (higher = more severe) | Owners         | Plan for Mitigation                                                                                  | Mitigation Effectiveness |
-|----------------------------------|-----------------------------------------------------------------------------|---------------|------------------|-------------|------------------|--------------------------------------------------------------------------------------------------------|---------------------------|
-| Competitive Software Emerges     | A similar or better app reduces relevance of your solution.                | 2             | 50               | 1.0         | Entire Team      | Highlight unique features; adapt quickly; focus on niche value.                                      | ↓ 60% (→ 0.4)             |
-| Poor Architecture Design         | Weak backend or UI design makes future improvements hard.                  | 3             | 50               | 1.5         | Development Lead | Conduct architecture reviews; apply modular design; consult best practices.                           | ↓ 66% (→ 0.51)            |
-| Dependency on Unsustained Library | A critical R package is no longer maintained.                              | 3             | 40               | 1.2         | Developers       | Track library activity; reduce library dependency by means of writing a low-level, mostly library-independent code, reduce tight coupling; identify backup options early.                         | ↓ 50% (→ 0.6)             |
-| Hosting Limitations              | Free Shiny servers have usage limits, restricting public access or scaling. | 2             | 70               | 1.4         | Deployment Lead  | Test multiple providers (shinyapps.io, Posit Cloud, self-hosting); (hypothetically) plan upgrade budget.               | ↓ 50% (→ 0.7)             |
+(lastly updated on Tuesday, August 26, 2025)
 
 
+---
 ## **Poorly Specified / Not Met / Unrealistically Defined Requirements**
 
 - **Undefined Non-Functional Requirements (NFR)**
