@@ -7,7 +7,7 @@ This page provides an overview of the folder and file structure of the Shiny app
 
 [![Architecture](https://raw.githubusercontent.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/refs/heads/main/www/images/app_architecture_august_2025.png)](https://raw.githubusercontent.com/LStepanek/web_embedded_application_for_support_in_statistical_analyses/refs/heads/main/www/images/app_architecture_august_2025.png)
 
-**Shiny is a web framework for developing web applications (apps).** A Shiny app consists of a user interface (UI) and a server functionality (shinyServer). The UI and server is written not only in pure R but can also incorporate JavaScript, CSS, and HTML. The app is served to the client (app user) through a host (Internet Protocol IP address) and port number. The server maintains a WebSocket connection to receive requests from the client. The R session behind the app processes these requests, translating them into the desired interactivity, and returns a response, usually an updated object (such as a plot or a table). The Shiny framework essentially ensures good communication between the violet and white components in the diagram above.
+**Shiny is a web framework for developing web applications (apps).** A Shiny app consists of a user interface (UI) and a server functionality (shinyServer). The UI and server is written not only in pure R but can also incorporate JavaScript, CSS, and HTML. The app is served to the client (app user) through a host (Internet Protocol IP address) and port number. The server maintains a WebSocket connection to receive requests from the client. The R session behind the app processes these requests, translating them into the desired interactivity, and returns a response, usually an updated object (such as a plot or a table). The Shiny framework essentially ensures good communication between the green and yellow components in the diagram above.
 
 The Shiny app is structured into five components:
 
@@ -35,7 +35,7 @@ The Shiny app is structured into five components:
 - The **`ui.R`** script defines the overall layout and **reactive elements** and is written in R language, its interactivity with other parts is maintained by shiny framework.
 - It bridges **user interactions** with the server, passing input values dynamically.
 - It uses pre-built Shiny components like:
-  - `fluidPage()`, `sidebarPanel()`, `mainPanel()`, `DTOutput()` (for tables), etc.
+  - `fluidPage()`, `sidebarPanel()`, `mainPanel()`, `DTOutput()` for tables, etc.
 
 ### **1.3 shinyServer (Backend Processing)**
 - The **`server.R`** script handles:
@@ -47,7 +47,7 @@ The Shiny app is structured into five components:
 - It processes **user inputs from `shinyUI`** and updates the UI dynamically.
 
 ### **1.4 Datasets (Database Layer)**
-- The **`datasets/` folder** contains CSV files used for statistical analysis.
+- The **`datasets/` folder** contains sample dataset files in various formats used for statistical analysis.
 - Examples of stored datasets:
   - `airquality.csv` › Air pollution measurements.
   - `house-prices.json` › Housing prices with various features and attributes.
